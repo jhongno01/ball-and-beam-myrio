@@ -1,0 +1,14 @@
+*.vi    binary
+*.vim   binary
+*.ctl   binary
+*.lvlib binary
+*.lvclass binary
+*.lvproj -text
+*.lvlps binary
+*.gif   binary
+*.png   binary
+*.jpg   binary
+*.step  -text
+*.3mf   binary
+*.gif   binary
+labview/documentation/** linguist-vendored
